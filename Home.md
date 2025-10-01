@@ -1,7 +1,8 @@
 ###  Добро пожаловать!
 ### Здесь содержатся 3 идеи проектов, оцененные экспертами 
 
-* [doSshikK](https://github.com/doSshikK) (Даша)
-* [Дина](https://github.com/Dina260404) (Даша)
+### Эксперты:
+* [Даша](https://github.com/doSshikK) 
+* [Дина](https://github.com/Dina260404) 
 
 
